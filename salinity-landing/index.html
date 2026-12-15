@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MilhSense salinity warning</title>
+<meta name="claude:search" content="Landing page for MilhSense, a concept salinity early-warning and smart irrigation system for farms in Al Dhafra, Abu Dhabi. Visitors read about the soil salinity problem, see how soil and well-water sensors plus weather data give irrigation advice, and try an interactive salt and water calculator. Sand-coloured desert farm illustration with date palms and a soil cross-section, a sample phone alert, and a pilot sign-up form.">
+<meta name="description" content="MilhSense: low-cost soil and water sensors plus weather data that warn Al Dhafra farmers about rising salinity and tell them exactly how much to irrigate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 C 22 11, 27 17, 27 21 A 11 11 0 0 1 5 21 C 5 17, 10 11, 16 2 Z" fill="var(--accent)"/><path d="M16 14 L 20 19.5 L 16 25 L 12 19.5 Z" fill="var(--salt)"/></svg>
+      MilhSense
+    </a>
+    <div class="links">
+      <a href="#problem">The problem</a>
+      <a href="#how">How it works</a>
+      <a href="#try">Try it</a>
+      <a href="#pilot">Pilot</a>
+    </div>
+    <a class="btn sm" href="#join">Join the pilot</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- Hero -->
+<section class="band hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="ar" lang="ar" dir="rtl">إنذار مبكر للملوحة وريّ ذكي</p>
+      <h1>Early salt warnings and smarter watering for Al Dhafra farms</h1>
+      <p class="lede">MilhSense pairs low-cost soil and water sensors with local weather data. It flags rising salinity before leaves burn, tells farmers when and how much to irrigate, and warns them when their well water is putting crops at risk.</p>
+      <div class="cta">
+        <a class="btn" href="#try">Try the salt calculator</a>
+        <a class="btn ghost" href="#how">How it works</a>
+      </div>
+      <ul class="ticks">
+        <li>For date palms, vegetables and fodder</li>
+        <li>Alerts in Arabic, English and Urdu</li>
+        <li>Solar-powered, no wiring in the field</li>
+      </ul>
+    </div>
+
+    <div class="art">
+      <div class="scene">
+      <svg viewBox="0 0 600 520" role="img" aria-label="Cross-section of an Al Dhafra farm: date palms on a drip line, a white salt crust on the surface, roots in salty soil, a solar salinity probe reaching root depth, and a well pumping saline groundwater through a water sensor.">
+        <defs>
+          <linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" style="stop-color:var(--sky1)"/>
+            <stop offset="1" style="stop-color:var(--sky2)"/>
+          </linearGradient>
+          <linearGradient id="g-soil" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" style="stop-color:var(--soil1)"/>
+            <stop offset="1" style="stop-color:var(--soil2)"/>
+          </linearGradient>
+          <linearGradient id="g-gw" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" style="stop-color:var(--gw1)"/>
+            <stop offset="1" style="stop-color:var(--gw2)"/>
+          </linearGradient>
+          <pattern id="bark" width="18" height="11" patternUnits="userSpaceOnUse">
+            <path d="M-2 11 L20 3" stroke="var(--trunk-dk)" stroke-width="2.2"/>
+          </pattern>
+          <path id="xtal" d="M0 -4.5 L3.2 0 L0 4.5 L-3.2 0 Z" fill="var(--salt)"/>
+          <g id="frond">
+            <path d="M0 0 C -30 -28, -74 -28, -108 8 C -96 2, -84 0, -72 1 C -52 -6, -28 -4, 0 9 Z"/>
+            <path d="M-2 3 C -32 -20, -72 -20, -104 6" fill="none" stroke="var(--leaf-lt)" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <g id="palm">
+            <ellipse cx="70" cy="3" rx="78" ry="5" fill="var(--shadow)"/>
+            <g fill="none" stroke="var(--root)" stroke-width="3" stroke-linecap="round">
+              <path d="M0 4 C -10 32, -40 52, -58 86"/>
+              <path d="M0 4 C 6 36, 22 60, 44 92"/>
+              <path d="M0 4 C -2 42, 2 72, -6 104"/>
+              <path d="M0 4 C 16 22, 50 36, 74 54"/>
+              <path d="M0 4 C -18 18, -52 28, -78 44"/>
+            </g>
+            <path d="M-9 2 C -8 -50, -4 -100, 1 -152 L 12 -152 C 10 -100, 9 -50, 10 2 Z" fill="var(--trunk)"/>
+            <path d="M-9 2 C -8 -50, -4 -100, 1 -152 L 12 -152 C 10 -100, 9 -50, 10 2 Z" fill="url(#bark)"/>
+            <path d="M3 2 C 4 -50, 6 -100, 7 -152 L 12 -152 C 10 -100, 9 -50, 10 2 Z" fill="var(--trunk-dk)" opacity=".55"/>
+            <g transform="translate(6 -152)">
+              <use href="#frond" fill="var(--leaf-dk)" transform="rotate(42)"/>
+              <use href="#frond" fill="var(--leaf-dk)" transform="scale(-1 1) rotate(42)"/>
+              <use href="#frond" fill="var(--leaf-dk)" transform="rotate(72)"/>
+              <use href="#frond" fill="var(--leaf-dk)" transform="scale(-1 1) rotate(-22)"/>
+              <circle cx="-6" cy="12" r="5" fill="var(--date)"/><circle cx="2" cy="16" r="5" fill="var(--date)"/><circle cx="10" cy="12" r="5" fill="var(--date)"/><circle cx="4" cy="8" r="5" fill="var(--date)"/><circle cx="-2" cy="19" r="4.5" fill="var(--date)"/>
+              <use href="#frond" fill="var(--leaf)" transform="rotate(-24)"/>
+              <use href="#frond" fill="var(--leaf)" transform="rotate(4)"/>
+              <use href="#frond" fill="var(--leaf)" transform="rotate(22)"/>
+              <use href="#frond" fill="var(--leaf)" transform="scale(-1 1) rotate(2)"/>
+              <use href="#frond" fill="var(--leaf)" transform="scale(-1 1) rotate(20)"/>
+            </g>
+          </g>
+        </defs>
+
+        <!-- sky and dunes -->
+        <rect width="600" height="260" fill="url(#g-sky)"/>
+        <circle cx="78" cy="74" r="62" fill="var(--sun)" opacity=".22"/>
+        <circle cx="78" cy="74" r="28" fill="var(--sun)"/>
+        <path d="M0 178 C 90 132, 170 146, 250 170 S 430 128, 600 160 L600 260 L0 260 Z" fill="var(--dune3)"/>
+        <use href="#palm" transform="translate(452 196) scale(.26)" opacity=".5"/>
+        <use href="#palm" transform="translate(486 194) scale(.22)" opacity=".5"/>
+        <path d="M0 214 C 110 178, 210 196, 310 210 S 490 186, 600 204 L600 260 L0 260 Z" fill="var(--dune2)"/>
+
+        <!-- ground -->
+        <rect y="250" width="600" height="270" fill="url(#g-soil)"/>
+        <rect y="244" width="600" height="10" fill="var(--field)"/>
+        <path d="M0 336 C 120 326, 220 344, 330 334 S 520 328, 600 338" fill="none" stroke="var(--soil2)" stroke-width="3" opacity=".5"/>
+
+        <!-- wetted bulbs under the drip line -->
+        <ellipse cx="170" cy="262" rx="46" ry="14" fill="var(--wet)"/>
+        <ellipse cx="272" cy="260" rx="34" ry="11" fill="var(--wet)"/>
+
+        <!-- salt crust and evaporation -->
+        <path d="M300 250 q6 -6 12 0 q6 -5 12 0 q7 -6 14 0 q6 -5 12 0 q7 -6 14 0 L364 255 L300 255 Z" fill="var(--salt)"/>
+        <path d="M428 250 q6 -5 12 0 q7 -6 14 0 q6 -5 12 0 L466 255 L428 255 Z" fill="var(--salt)"/>
+        <path d="M14 250 q6 -5 12 0 q7 -6 14 0 q6 -5 12 0 q6 -6 12 0 L66 255 L14 255 Z" fill="var(--salt)"/>
+        <g fill="none" stroke="var(--evap)" stroke-width="2" stroke-linecap="round">
+          <path d="M316 236 q-5 -8 0 -16 q5 -8 0 -16"/>
+          <path d="M338 232 q-5 -8 0 -16 q5 -8 0 -16"/>
+          <path d="M446 236 q-5 -8 0 -16 q5 -8 0 -16"/>
+        </g>
+
+        <!-- salt crystals in the soil, densest near the top -->
+        <g>
+          <use href="#xtal" x="292" y="266"/><use href="#xtal" x="318" y="262"/><use href="#xtal" x="344" y="270"/><use href="#xtal" x="362" y="262"/>
+          <use href="#xtal" x="438" y="266"/><use href="#xtal" x="462" y="272"/><use href="#xtal" x="30" y="266"/><use href="#xtal" x="58" y="272"/>
+          <use href="#xtal" x="232" y="270"/><use href="#xtal" x="110" y="274"/><use href="#xtal" x="330" y="290"/><use href="#xtal" x="372" y="296"/>
+          <use href="#xtal" x="452" y="300"/><use href="#xtal" x="22" y="300"/><use href="#xtal" x="226" y="306"/><use href="#xtal" x="96" y="318"/>
+          <use href="#xtal" x="352" y="346" opacity=".7"/><use href="#xtal" x="474" y="360" opacity=".7"/><use href="#xtal" x="50" y="380" opacity=".6"/><use href="#xtal" x="300" y="392" opacity=".6"/>
+        </g>
+
+        <!-- root zone outline -->
+        <ellipse cx="196" cy="304" rx="128" ry="58" fill="none" stroke="var(--salt)" stroke-width="2" stroke-dasharray="6 7" opacity=".55"/>
+
+        <!-- drip line -->
+        <path d="M486 232 L486 247 L96 247" fill="none" stroke="var(--pipe)" stroke-width="5" stroke-linejoin="round"/>
+        <g fill="var(--gw1)">
+          <path d="M150 252 q3 5 0 8 q-3 -3 0 -8 Z"/><path d="M190 252 q3 5 0 8 q-3 -3 0 -8 Z"/><path d="M256 252 q3 5 0 8 q-3 -3 0 -8 Z"/><path d="M290 252 q3 5 0 8 q-3 -3 0 -8 Z"/>
+        </g>
+
+        <!-- palms -->
+        <use href="#palm" transform="translate(170 248)"/>
+        <use href="#palm" transform="translate(272 248) scale(.74)"/>
+
+        <!-- groundwater -->
+        <path d="M0 448 C 100 436, 200 458, 300 446 S 500 436, 600 450 L600 520 L0 520 Z" fill="url(#g-gw)"/>
+        <path d="M30 470 q20 -6 40 0 t40 0 M200 482 q20 -6 40 0 t40 0 M380 466 q20 -6 40 0 t40 0" fill="none" stroke="var(--gw-lt)" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- salinity probe -->
+        <ellipse cx="428" cy="251" rx="30" ry="3.5" fill="var(--shadow)"/>
+        <rect x="397" y="192" width="6" height="58" fill="var(--metal-dk)"/>
+        <rect x="396" y="250" width="8" height="130" rx="4" fill="var(--metal)"/>
+        <rect x="400" y="250" width="4" height="126" fill="var(--metal-dk)" opacity=".6"/>
+        <circle cx="400" cy="302" r="20" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 5"/>
+        <circle cx="400" cy="352" r="20" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 5"/>
+        <rect x="392" y="298" width="16" height="9" rx="2" fill="var(--accent)"/>
+        <rect x="392" y="348" width="16" height="9" rx="2" fill="var(--accent)"/>
+        <rect x="382" y="168" width="36" height="28" rx="5" fill="var(--device)"/>
+        <rect x="382" y="168" width="36" height="5" rx="2.5" fill="var(--device-lt)"/>
+        <circle cx="409" cy="184" r="3.5" fill="var(--accent)"/>
+        <line x1="388" y1="168" x2="388" y2="128" stroke="var(--metal-dk)" stroke-width="2.5"/>
+        <circle cx="388" cy="126" r="3.5" fill="var(--metal-dk)"/>
+        <path d="M396 116 a12 12 0 0 1 0 18 M402 110 a20 20 0 0 1 0 30" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M398 164 L432 150 L436 158 L402 172 Z" fill="var(--panel)"/>
+        <path d="M409 160 L413 168 M420 155 L424 163 M400 168 L434 154" stroke="var(--panel-lt)" stroke-width="1.2"/>
+
+        <!-- well, pump and water sensor -->
+        <ellipse cx="572" cy="251" rx="26" ry="3.5" fill="var(--shadow)"/>
+        <rect x="545" y="252" width="11" height="204" fill="var(--metal)"/>
+        <rect x="551" y="252" width="5" height="204" fill="var(--metal-dk)" opacity=".6"/>
+        <rect x="543" y="452" width="15" height="34" rx="3" fill="var(--metal-dk)"/>
+        <path d="M546 458 h9 M546 466 h9 M546 474 h9" stroke="var(--metal)" stroke-width="2"/>
+        <rect x="486" y="226" width="48" height="9" fill="var(--metal)"/>
+        <rect x="530" y="208" width="44" height="42" rx="6" fill="var(--device)"/>
+        <rect x="530" y="208" width="44" height="6" rx="3" fill="var(--device-lt)"/>
+        <rect x="500" y="221" width="13" height="19" rx="3" fill="var(--accent)"/>
+      </svg>
+
+      <span class="tag" style="left:55%;top:52.5%">Salt crust</span>
+      <span class="tag" style="left:32.7%;top:64%">Root zone</span>
+      <span class="tag tag-r" style="left:70.5%;top:62.5%">Soil probe</span>
+      <span class="tag" style="left:85%;top:36%">Water sensor</span>
+      <span class="tag" style="left:22%;top:93.5%">Saline groundwater</span>
+      </div>
+
+      <div class="phone" role="group" aria-label="Sample phone alert">
+        <p class="ph-top"><span class="dot"></span>MilhSense · 18:40</p>
+        <p class="ph-title">Block 3 · date palms</p>
+        <p>Root-zone salt <b>3.6 dS/m</b> and rising, up 0.5 this week. Palm limit: 4.0.</p>
+        <p class="ph-act">Tonight 21:00: irrigate <b>38 min</b>, including a 20% flush to push salt below the roots.</p>
+        <p class="ph-note">Sample alert</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Problem -->
+<section class="band dark" id="problem">
+  <div class="wrap">
+    <h2>Al Dhafra has the saltiest farm soil in Abu Dhabi</h2>
+    <p class="intro">The Environment Agency – Abu Dhabi's 2024 State of Environment report ranks Al Dhafra highest in the emirate for average soil salinity, and names saline groundwater and inefficient irrigation as factors that make it worse.</p>
+
+    <div class="stats">
+      <div class="stat">
+        <p class="num">About 60%</p>
+        <p>of surface soil samples in Al Dhafra fall in the “very high salinity” class, above 40 dS/m.</p>
+        <p class="src">EAD Soil Quality Monitoring Programme, cited in its Climate Change Adaptation Plan 2025–2050 <a href="#src-2">[2]</a></p>
+      </div>
+      <div class="stat">
+        <p class="num">80%+</p>
+        <p>of irrigated land across the emirate is affected by salinity to some degree.</p>
+        <p class="src">EAD presentation, FAO Global Symposium on Soils and Water 2023 <a href="#src-3">[3]</a></p>
+      </div>
+      <div class="stat">
+        <p class="num">About 71%</p>
+        <p>of Abu Dhabi's total water needs are met by groundwater, a reserve that refills very slowly.</p>
+        <p class="src">EAD, reported August 2025 <a href="#src-4">[4]</a></p>
+      </div>
+    </div>
+
+    <h3 class="sub">How salt takes over a field</h3>
+    <ol class="flow">
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 C 31 15, 37 22, 37 29 A 13 13 0 0 1 11 29 C 11 22, 17 15, 24 5 Z" fill="var(--gw1)"/><path d="M20 26 l3 4 -3 4 -3 -4 Z M28 24 l3 4 -3 4 -3 -4 Z" fill="var(--salt)"/></svg>
+        <h4>Salty water goes in</h4>
+        <p>Many farm wells pump brackish groundwater, so every irrigation adds more salt to the soil.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="9" fill="var(--sun)"/><path d="M8 42 h32" stroke="var(--salt)" stroke-width="4" stroke-linecap="round"/><path d="M15 36 q-3 -4 0 -8 M24 36 q-3 -4 0 -8 M33 36 q-3 -4 0 -8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <h4>Heat takes the water, leaves the salt</h4>
+        <p>Evaporation and plant uptake remove water. The salt stays in the root zone and creeps up into a white crust.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 30 q6 -6 12 0 t12 0 t12 0 t8 0" fill="none" stroke="var(--gw1)" stroke-width="4" stroke-linecap="round"/><path d="M4 39 q6 -6 12 0 t12 0 t12 0 t8 0" fill="none" stroke="var(--gw1)" stroke-width="4" stroke-linecap="round" opacity=".6"/><circle cx="36" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M36 9 v5 l3 2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h4>Watering by guesswork</h4>
+        <p>Flood irrigation and fixed schedules give too little water to flush salt down, or waste scarce groundwater and raise the water table.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40 C 8 20, 22 8, 42 6 C 40 26, 28 40, 8 40 Z" fill="var(--leaf)"/><path d="M30 8 C 40 6, 42 6, 42 6 C 41 14, 39 20, 36 24 Z" fill="var(--bad)"/><path d="M8 40 L 32 16" stroke="var(--leaf-lt)" stroke-width="2"/></svg>
+        <h4>Damage shows late</h4>
+        <p>By the time leaves scorch and yields drop, the soil is already salty, and slow and costly to recover.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>Measure the salt, follow the weather, water exactly enough</h2>
+    <p class="intro">Three inputs feed one clear instruction a day: sensors in the soil and on the well say how salty things are, and the forecast says how thirsty the crop will be.</p>
+
+    <ol class="parts">
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="6" width="24" height="16" rx="3" fill="var(--device)"/><circle cx="38" cy="14" r="2.5" fill="var(--accent)"/><rect x="29" y="22" width="6" height="38" rx="3" fill="var(--metal)"/><rect x="26" y="38" width="12" height="5" rx="1.5" fill="var(--accent)"/><rect x="26" y="50" width="12" height="5" rx="1.5" fill="var(--accent)"/><path d="M4 30 h56" stroke="var(--field)" stroke-width="3"/></svg>
+        <h3>Soil probe</h3>
+        <p>Reads salinity and moisture at 30 and 60 cm, inside the root zone where damage starts. Solar-powered, reports every hour.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="27" width="56" height="10" fill="var(--metal)"/><rect x="24" y="20" width="14" height="24" rx="4" fill="var(--accent)"/><path d="M52 44 q3 6 0 9 q-3 -3 0 -9 Z" fill="var(--gw1)"/></svg>
+        <h3>Well-water sensor</h3>
+        <p>Clamped on the pump outlet, it checks water salinity on every run, so a well turning saltier is caught the same day.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="24" r="11" fill="var(--sun)"/><path d="M20 48 a10 10 0 0 1 4 -19 a13 13 0 0 1 25 3 a8 8 0 0 1 1 16 Z" fill="var(--cloud)"/><path d="M8 56 h20 M34 56 h22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".5"/></svg>
+        <h3>Local weather</h3>
+        <p>Temperature, humidity and wind give each day's crop water demand, so watering follows the heat, not the calendar.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="4" width="28" height="56" rx="6" fill="var(--device)"/><rect x="22" y="11" width="20" height="40" rx="2" fill="var(--screen)"/><rect x="25" y="16" width="14" height="4" rx="2" fill="var(--accent)"/><rect x="25" y="24" width="14" height="3" rx="1.5" fill="var(--muted)"/><rect x="25" y="30" width="10" height="3" rx="1.5" fill="var(--muted)"/></svg>
+        <h3>One instruction a day</h3>
+        <p>Each evening the farmer gets how long to irrigate each block, including just enough extra water to push salt below the roots.</p>
+      </li>
+    </ol>
+
+    <div class="alerts">
+      <div class="alerts-copy">
+        <h3>Three kinds of warning, sent by SMS or messaging app</h3>
+        <p>Alerts are short, in the farm team's own language, and always say what to do next. A web dashboard keeps the full history for farm owners and advisers.</p>
+      </div>
+      <ul class="alert-list">
+        <li class="al watch"><b>Watch</b><span>Root-zone salt is rising toward this crop's limit. Nothing to change yet; the next readings decide.</span></li>
+        <li class="al act"><b>Flush</b><span>Salt has reached the limit. Tonight's plan adds a measured flush to wash it below the roots.</span></li>
+        <li class="al water"><b>Water quality</b><span>The well has turned saltier. Blend with fresher water, switch source, or protect sensitive crops first.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Simulator -->
+<section class="band sand" id="try">
+  <div class="wrap sim">
+    <div class="sim-copy">
+      <h2>Too little water lets salt build up. Too much wastes the well.</h2>
+      <p>Pick a crop, set how salty your irrigation water is, then change how much extra water you give to flush the salt down. The sensors find the right amount every day; this calculator shows the idea.</p>
+      <p class="note">Simplified long-run model using the crop salt-tolerance and leaching tables in FAO Irrigation and Drainage Paper 29 <a href="#src-5">[5]</a>. Real fields vary, which is why MilhSense measures instead of guessing.</p>
+    </div>
+
+    <div class="panel">
+      <fieldset class="crops">
+        <legend>Crop</legend>
+        <div class="chips" id="crops"></div>
+      </fieldset>
+
+      <div class="ctl">
+        <label for="ecw">Irrigation water salinity <output id="ecw-out" for="ecw">4.0 dS/m</output></label>
+        <input type="range" id="ecw" min="0.5" max="12" step="0.1" value="4">
+        <p class="hint">Under 0.7 dS/m: no restriction. 0.7–3: use with care. Over 3: severe restriction.</p>
+      </div>
+
+      <div class="ctl">
+        <label for="lf">Extra water to flush salt <output id="lf-out" for="lf">10%</output></label>
+        <input type="range" id="lf" min="5" max="70" step="1" value="10">
+      </div>
+
+      <div class="gauge" aria-hidden="true">
+        <div class="g-track"><div class="g-fill" id="g-fill"></div><div class="g-mark" id="g-mark"><span id="g-mark-l">Limit 4.0</span></div></div>
+        <div class="g-scale"><span style="left:0;transform:none">0</span><span style="left:25%">5</span><span style="left:50%">10</span><span style="left:75%">15</span><span style="left:100%;transform:translateX(-100%)">20 dS/m</span></div>
+      </div>
+
+      <div class="results" aria-live="polite">
+        <div><p class="k">Root-zone salt</p><p class="v" id="r-ece">8.4 <small>dS/m</small></p></div>
+        <div><p class="k">Expected yield</p><p class="v" id="r-yield">84%</p></div>
+        <div><p class="k">Water used</p><p class="v" id="r-water">111% <small>of crop need</small></p></div>
+      </div>
+
+      <p class="status" id="status">Move the sliders to see the result.</p>
+      <div class="rec">
+        <p id="rec">Sensor-guided amount appears here.</p>
+        <button type="button" class="btn sm" id="apply">Use sensor-guided amount</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Impact -->
+<section class="band" id="impact">
+  <div class="wrap">
+    <h2>Success is measured on the farm, in one season</h2>
+    <p class="intro">Every pilot farm gets a baseline before the season and the same measurements after it, so the results speak for themselves.</p>
+    <div class="metrics">
+      <div>
+        <h3>Less water wasted</h3>
+        <p>Cubic metres pumped per tonne of produce, compared with the farm's own baseline and with neighbouring farms.</p>
+      </div>
+      <div>
+        <h3>Fewer salt surprises</h3>
+        <p>Share of the season each block's root zone stays below its crop's salt limit, and how many days of warning came before any visible stress.</p>
+      </div>
+      <div>
+        <h3>Healthier soil</h3>
+        <p>Lab soil salinity at the start and end of the season, at the same spots, to confirm the root zone is getting cleaner, not saltier.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pilot -->
+<section class="band soft" id="pilot">
+  <div class="wrap">
+    <h2>A one-season pilot with Al Dhafra farms</h2>
+    <ol class="steps">
+      <li><p class="when">Before planting</p><h3>Baseline</h3><p>Lab-test soil and every well on each pilot farm, and record current water use.</p></li>
+      <li><p class="when">Week 1</p><h3>Install</h3><p>One probe per irrigation block and one sensor per well. Train the farm team on the alerts.</p></li>
+      <li><p class="when">Whole season</p><h3>Guide</h3><p>Daily irrigation advice, salt and water alerts, and a short weekly check-in call.</p></li>
+      <li><p class="when">After harvest</p><h3>Compare and share</h3><p>Repeat the soil tests, compare water and yield with the baseline, and publish what we learn.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Challenge statement -->
+<section class="band accent">
+  <div class="wrap">
+    <blockquote>
+      <p>How might we help Al Dhafra farmers detect and reduce soil salinity early, while using scarce irrigation water more efficiently?</p>
+      <footer>Our challenge statement</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="band" id="faq">
+  <div class="wrap faq-grid">
+    <h2>Questions farmers ask</h2>
+    <div class="faq">
+      <details>
+        <summary>What is in the kit?</summary>
+        <p>A soil probe with salinity and moisture sensors at two depths, a clamp-on water salinity sensor for each well, a low-power radio node with a small solar panel, and one gateway near the farmhouse. All parts are off the shelf and can be replaced locally.</p>
+      </details>
+      <details>
+        <summary>Does it work without good mobile signal?</summary>
+        <p>Yes. Field sensors send readings over long-range, low-power radio (LoRa) to the gateway. Alerts go out by SMS, which needs only a basic signal.</p>
+      </details>
+      <details>
+        <summary>Does it replace soil lab tests?</summary>
+        <p>No. A lab test at the start of the season calibrates the probes. The sensors then track change every hour between tests, which a lab cannot do.</p>
+      </details>
+      <details>
+        <summary>What if my well water is simply too salty?</summary>
+        <p>MilhSense tells you when no amount of extra water can protect a crop, and suggests what can: blending with fresher water, switching source, or moving sensitive crops to better-watered blocks.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Join -->
+<section class="band dark" id="join">
+  <div class="wrap join">
+    <div>
+      <h2>Farm in Al Dhafra? Join the pilot.</h2>
+      <p class="intro">We are looking for farms growing date palms, vegetables or fodder, with at least one well. Tell us where you are and we will get in touch.</p>
+    </div>
+    <form id="join-form" class="form" novalidate>
+      <div class="field">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-area">Area</label>
+        <select id="f-area" name="area" required>
+          <option value="">Choose an area</option>
+          <option>Liwa</option>
+          <option>Madinat Zayed</option>
+          <option>Ghayathi</option>
+          <option>Al Mirfa</option>
+          <option>Al Ruwais</option>
+          <option>Al Sila</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-crop">Main crop</label>
+        <select id="f-crop" name="crop" required>
+          <option value="">Choose a crop</option>
+          <option>Date palms</option>
+          <option>Vegetables</option>
+          <option>Fodder</option>
+          <option>Mixed</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-contact">Phone or email</label>
+        <input id="f-contact" name="contact" autocomplete="tel" required>
+      </div>
+      <button class="btn" type="submit">Register interest</button>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p class="brand foot-brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 C 22 11, 27 17, 27 21 A 11 11 0 0 1 5 21 C 5 17, 10 11, 16 2 Z" fill="var(--accent)"/><path d="M16 14 L 20 19.5 L 16 25 L 12 19.5 Z" fill="var(--salt)"/></svg>
+      MilhSense
+    </p>
+    <p>A concept project for an environmental innovation challenge. Figures are rounded; check the original reports before quoting them.</p>
+    <h2 class="src-h">Sources</h2>
+    <ol class="sources">
+      <li id="src-1">Environment Agency – Abu Dhabi, <a href="https://www.ead.gov.ae/">Abu Dhabi State of Environment Report 2024</a>.</li>
+      <li id="src-2">Gulf News, <a href="https://gulfnews.com/uae/environment/abu-dhabi-turns-to-artificial-intelligence-to-tackle-soil-salinity-crisis-1.500278606">Abu Dhabi turns to artificial intelligence to tackle soil salinity crisis</a>, citing EAD's Climate Change Adaptation Plan for the Environment Sector 2025–2050.</li>
+      <li id="src-3">EAD, <a href="https://fao.org/fileadmin/user_upload/GSP/GSOWA23/GSOWA23_Presentations/DAY_2/Theme2-03-_Bayan_Athamneh-GSOWA23-_Abu_Dhabi_s_Integrated_Approach.pdf">Abu Dhabi's integrated approach</a>, presentation at the FAO Global Symposium on Soils and Water 2023.</li>
+      <li id="src-4">Gulf Today, <a href="https://www.gulftoday.ae/news/2025/08/05/groundwater-meets-71-per-cent-of-abu-dhabis-total-water-needs">Groundwater meets 71 per cent of Abu Dhabi's total water needs</a>, 5 August 2025.</li>
+      <li id="src-5">Ayers and Westcot, <a href="https://www.fao.org/3/t0234e/t0234e00.htm">Water quality for agriculture</a>, FAO Irrigation and Drainage Paper 29.</li>
+      <li id="src-6">EAD, <a href="https://www.ead.gov.ae/en/Media-Centre/News/Policy-to-Protect-Soil-from-Degradation-2024">Policy to Protect Soil from Degradation 2024</a>.</li>
+    </ol>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
