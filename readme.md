@@ -1,44 +1,51 @@
 # MilhSense
 
-**A salinity early-warning concept for farms in Al Dhafra, UAE.**
+**A salinity early warning and irrigation support prototype for Al Dhafra farms.**
 
-MilhSense explores how farmers could detect rising soil and irrigation-water salinity early and use scarce water more carefully. The project is currently a responsive, interactive prototype that explains the concept through a farm illustration, simulated dashboard, multilingual alert preview, and calculator.
+Farmers in Al Dhafra work with scarce water and soils that can accumulate salt. The Environment Agency – Abu Dhabi reports that Al Dhafra has the emirate's highest average soil salinity. Saline groundwater and inefficient irrigation can increase the pressure. [State of Environment Report 2024](https://www.ead.gov.ae/-/media/Project/EAD/EAD/Biodiversity/ADSOE-2024.pdf#page=39)
 
-> **Challenge:** How might we help Al Dhafra farmers detect and reduce soil salinity early, while using scarce irrigation water more efficiently?
+## Open the prototype
 
-## Explore the prototype
+- [Open the shared preview](https://claude.ai/artifact/Bztm45LyLP4eMkP9C9w5MW#try) if you have access to the Claude artifact.
+- For the version in this repository, download or clone it and open [salinity-landing/index.html](salinity-landing/index.html) in a browser. The site uses HTML, CSS and JavaScript with no build step or package installation.
 
-Open [salinity-landing/index.html](salinity-landing/index.html) in a web browser. The prototype is a static site; it has no build step and no package dependencies. An internet connection is used to load the Readex Pro font from Google Fonts.
+## What works
 
-## What you can try
+For a short walkthrough, see the [judge demo guide](docs/demo-guide.md).
 
-- **Farm cross-section:** Select labels on the illustration to learn about the drip line, salt crust, root zone, soil probe, water sensor, and groundwater.
-- **Season dashboard:** Replay or scrub a simulated 120-day summer across three demo farm blocks. Compare the MilhSense approach with a fixed watering schedule, inspect salt and water indicators, and select alerts to jump to a day in the simulation.
-- **Alert preview:** Browse watch, flush, water-quality, and heat-wave alerts in English, Arabic, or Urdu.
-- **Salt and water calculator:** Explore how crop choice, well-water salinity, and flushing affect illustrative root-zone salt, yield, and water-use estimates.
-- **Pilot form:** Try the validated sign-up form interface. It is a demo and does not submit or store entries.
-- **Responsive layout:** Use the sticky section navigation and mobile menu; the site also includes light and dark themes.
+- Explore the farm cross-section and select labels for the root zone, drip line, soil probe and well-water sensor.
+- Replay the 120-day simulated season. Switch between MilhSense and a fixed schedule, select a farm block, inspect salt and water indicators, and open alerts.
+- Preview watch, flush, water quality and heat alerts in English, Arabic and Urdu.
+- Change crop, water salinity and flushing inputs in the calculator to explore estimated root-zone salinity, yield and water use.
+- Explore the pilot form's validation. The form currently sends and stores no entries.
+
+## How it works
+
+The simulation compares a fixed watering schedule with a proposed schedule based on crop water demand and a salinity target. It illustrates how a change in well-water quality could trigger a review of water sources. The calculator uses a simplified model informed by FAO Irrigation and Drainage Paper 29. The dashboard uses simulated data. The prototype has no connected field sensors, live weather feed or messaging service. Its outputs require local agronomic validation before field use.
+
+## What makes the approach worth exploring
+
+Existing products already offer irrigation scheduling and soil sensing. [CropX Apex](https://cropx.com/cropx-platform/precision-soil-sensor-apex/) measures root-zone salinity and [Netafim GrowSphere](https://www.netafim.com/en/digital-farming) connects sensors and irrigation planning. MilhSense focuses on explaining salinity and well-water decisions for Al Dhafra operators, with three language previews and a comparison of schedules. Local user research and a fuller product comparison are needed to establish its distinct value.
+
+## Pilot and impact
+
+A proposed pilot would start with three irrigation blocks and two wells. A farm manager would retain control of watering, and an agronomist would review thresholds and drainage. Measure water applied per hectare, root-zone salinity and crop yield against comparable blocks. [Pilot plan](docs/pilot-plan.md) · [Illustrative budget and positioning](docs/cost-and-positioning.md)
+
+## User evidence
+
+[User testing record](evidence/user-testing.md) contains a session template and suggested tasks. Add actual observations and changes after sessions take place. No completed sessions or local partnership are documented in this repository yet.
 
 ## Project files
 
-| File | Purpose |
-| --- | --- |
-| [salinity-landing/index.html](salinity-landing/index.html) | Page content and farm illustration |
-| [salinity-landing/styles.css](salinity-landing/styles.css) | Responsive layout, colors, and themes |
-| [salinity-landing/script.js](salinity-landing/script.js) | Navigation, interactive illustration, demo simulation, alerts, calculator, and form validation |
-| [salinity-landing/README.md](salinity-landing/README.md) | Prototype details and simulation notes |
+- [Prototype HTML](salinity-landing/index.html)
+- [Styles](salinity-landing/styles.css)
+- [Simulation and interactions](salinity-landing/script.js)
+- [Prototype notes](salinity-landing/README.md)
 
-## Important limitations
+## Deploy the demo
 
-- The dashboard uses illustrative simulated data, not live farm, sensor, or weather data.
-- The calculator is a simplified educational model informed by crop salt-tolerance and leaching tables in FAO Irrigation and Drainage Paper 29. It is not agricultural advice; consult local specialists and verify source data before making decisions.
-- The pilot form is front-end only. It does not transmit or save information.
-- The prototype demonstrates a concept. It does not yet connect to deployed sensors, farm accounts, or a real alert service.
-
-## Background
-
-The Environment Agency – Abu Dhabi's [State of Environment Report 2024](https://www.ead.gov.ae/-/media/Project/EAD/EAD/Biodiversity/ADSOE-2024.pdf#page=39) reports that Al Dhafra has the emirate's highest average soil salinity. It also identifies saline groundwater and inefficient irrigation as pressures that can worsen soil salinity. MilhSense is a prototype exploring an early-warning and irrigation-support response to that local challenge.
+The repository includes a manually triggered GitHub Pages workflow. In repository Settings → Pages, select GitHub Actions as the source if Pages is available for your account and repository. Then open Actions → Deploy MilhSense demo → Run workflow. Review the site's intended audience and visibility before running it. The workflow publishes the contents of `salinity-landing` and reports the site URL in the deployment result.
 
 ## License
 
-No license has been specified for this repository yet.
+No license has been specified.
