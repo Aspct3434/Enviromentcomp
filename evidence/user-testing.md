@@ -1,59 +1,31 @@
 # MilhSense user testing record
 
-## Evidence status
+## Feedback from university classmates
 
-No completed sessions are documented here yet. The following is a plan and recording template. Add only observations from people who actually tried the prototype. Use anonymous IDs and roles with permission. Avoid publishing contact details or identifiable recordings.
+The project team received feedback from two Khalifa University classmates on the MilhSense prototype. The notes below summarize their feedback. Both participants are students, so this is early usability feedback. Field validation with farm operators remains a future step.
 
-## Session plan
+### Participant 1 — Abdulrahman
 
-Invite at least two people with relevant perspectives, such as a farm operator and an agriculture student. Explain that the dashboard uses simulated data and ask permission to record anonymous notes. Allow about 10 minutes per person.
+- **Role:** BSc Computer Engineering student, Khalifa University.
+- **Feedback:** The live demo covers 120 days. Abdulrahman asked how the simulation would handle a longer period. He also wanted more notes and reports so that he could find and understand individual problems more easily.
+- **Proposed improvement:** Explore a longer or configurable simulation period and add clearer issue summaries with links to the relevant block, day and warning.
 
-| Task | Prompt | Record |
-| --- | --- | --- |
-| Understand the problem | What is MilhSense trying to help with? | Their explanation in their own words |
-| Explore the dashboard | Replay the season and switch schedules. What changes? | Completion without help and any confusion |
-| Interpret a warning | Select a block and explain why the alert appeared. What would you check next? | Interpretation, hesitation and questions |
-| Use the calculator | Change the crop and water salinity. Explain the result. | Completion and understanding of the estimates |
-| Suggest improvements | What would make this easier to use? | Specific feedback and suggested changes |
+### Participant 2 — Ahmed
 
-Avoid coaching before the participant tries each task. Record any help you provide. Do not treat simulated outputs as field recommendations.
+- **Role:** BSc Energy Engineering student with a Renewable Energy Concentration, Khalifa University.
+- **Feedback:** Ahmed understood the alerts and calculator. He wanted clearer explanations of when to irrigate and what each warning means.
+- **Proposed improvement:** Add a plain-language explanation to each warning that describes its trigger and the next step for the farm team to review.
 
-## Session records
+## What we learned
 
-Copy the template below for each completed session.
+The feedback points to two priorities. The simulation should make issues easier to locate over time, and the alerts should explain their meaning and suggested next steps in simple language. The proposed improvements above remain to be implemented and reviewed with users.
 
-### Session template
+## Limits and next steps
 
-- Session ID and date
-- Participant role and relevant experience
-- Device and language used
-- Permission to share anonymous notes
-- Tasks completed independently
-- Tasks requiring help and what help was given
-- Observed confusion or errors
-- Feedback in the participant's own words, if permission was given
-- Suggested improvement
-- Change made and link to the relevant commit, if completed
+This small student feedback sample supports usability improvements. It does not establish agronomic accuracy or water savings. After making the changes, ask the participants to locate a specific issue and explain a warning again. Seek feedback from a farm operator or agronomist before field use.
 
-## Findings and changes
+## Recording future sessions
 
-After the sessions, summarize the evidence below. Keep planned changes separate from changes already made.
+With permission, record the participant's role, date, tasks attempted, what they understood, points of confusion and suggested improvements. Link each completed change to its commit. Keep personal contact details out of the repository.
 
-| Observation | Session IDs | Change made or proposed | Status and commit |
-| --- | --- | --- | --- |
-| Add an observed finding | Add IDs | Describe the response | Pending |
-
-## Limits
-
-A small usability session can reveal confusing language and navigation. It cannot establish field accuracy, water savings or adoption across Al Dhafra. Those require further evaluation through the [proposed pilot](../docs/pilot-plan.md).
-
-
-## Hypothetical example — not evidence of completed testing
-
-This fictional scenario demonstrates how to summarize a usability session. It must not be counted as real user evidence.
-
-In this example, a local farmer explores the dashboard and finds the alerts easy to understand, but asks for clearer guidance on when to review irrigation. An agriculture student tries the salt and water calculator and asks for a simpler explanation of what each warning means.
-
-### Example lessons and planned improvements
-
-The example suggests using simpler alert descriptions and explaining the reason for each suggested action. A future session with real participants should check whether those changes improve understanding.
+See the [proposed pilot](../docs/pilot-plan.md) for field measurements and safeguards.
