@@ -33,7 +33,7 @@ A proposed pilot would start with three irrigation blocks and two wells. A farm 
 
 ## User evidence
 
-[User testing record](evidence/user-testing.md) contains a session template and suggested tasks. Add actual observations and changes after sessions take place. No completed sessions or local partnership are documented in this repository yet.
+[User testing record](evidence/user-testing.md) summarizes feedback from two Khalifa University classmates and identifies proposed improvements. Field validation and a local partnership remain future work.
 
 ## Project files
 
@@ -45,7 +45,3 @@ A proposed pilot would start with three irrigation blocks and two wells. A farm 
 ## Deploy the demo
 
 The repository includes a manually triggered GitHub Pages workflow. In repository Settings → Pages, select GitHub Actions as the source if Pages is available for your account and repository. Then open Actions → Deploy MilhSense demo → Run workflow. Review the site's intended audience and visibility before running it. The workflow publishes the contents of `salinity-landing` and reports the site URL in the deployment result.
-
-## License
-
-No license has been specified.
