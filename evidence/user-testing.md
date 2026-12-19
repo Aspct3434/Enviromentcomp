@@ -46,3 +46,14 @@ After the sessions, summarize the evidence below. Keep planned changes separate 
 ## Limits
 
 A small usability session can reveal confusing language and navigation. It cannot establish field accuracy, water savings or adoption across Al Dhafra. Those require further evaluation through the [proposed pilot](../docs/pilot-plan.md).
+
+
+## Hypothetical example — not evidence of completed testing
+
+This fictional scenario demonstrates how to summarize a usability session. It must not be counted as real user evidence.
+
+In this example, a local farmer explores the dashboard and finds the alerts easy to understand, but asks for clearer guidance on when to review irrigation. An agriculture student tries the salt and water calculator and asks for a simpler explanation of what each warning means.
+
+### Example lessons and planned improvements
+
+The example suggests using simpler alert descriptions and explaining the reason for each suggested action. A future session with real participants should check whether those changes improve understanding.
